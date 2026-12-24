@@ -49,10 +49,7 @@ textarea{min-height:90px;resize:vertical}button{border:0;border-radius:5px;paddi
 <p class="intro">Sergeant - Metropolitan Operations 19</p>
 <div class="grid">
     
-    </style>
-</head>
 <body>
 <header><h1>Note</h1><p>They are also police constables serving in the MO19 and Frontline Policing divisions.</p></header>
     
 
-</script></body></html>
